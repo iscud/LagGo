@@ -1,0 +1,11 @@
+node_modules/
+dist/
+wailsjs/
+build/bin/
+*.db
+*.db-*
+*.log
+*.syso
+build/icon.ico
+env.ps1
+media/
